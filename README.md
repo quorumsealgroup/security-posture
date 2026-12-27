@@ -31,7 +31,7 @@ Product details, editions, and pricing are on the QSG Watchdog page linked below
 
 | Release file | SHA-256 | SHA-512 |
 | --- | --- | --- |
-| `QSG-Watchdog-v1.0.3.zip` | `d43f26970b3af915b008614a58d16e87982c8c753a006279652addaf3dbffd48` | `c88953419531fed88c6951177a81687b9bcd2953a517146721d61a35bbc2046544e2ec8a98129e9d4671e61f3e703206a9b1d52e77fbcf81a9f4676f4f018e2a` |
+| `QSG-Watchdog-v1.0.3.zip` | `0bc831e6ce95309460f8adab06c949e1e96a8feb2d8935bdba98ebc2fc27fa0b` | `62b8c188330f3c5e21ed94d41eaaef61c483425ffe48bedacc6fc45f4ad0582466655d38f410af4969b24f62cab847b0d15733f94e8df76f4349cc8b3fc7c319` |
 | `QSG-SealSign-v1.0.0.zip` | `96950c4c9c4a387785eae4a88c029509cf267617d2fd37ca52a0085946e54924` | `d84dc3a670202fd47b351b83fd614007871a764b34a9a88916df935f742a12877f2f4bb14208ad912b72cd7535d41606fc4bc49c82660e8f35480457d6290c6b` |
 
 The same SHA-256 checksums are published in [`CHECKSUMS.txt`](CHECKSUMS.txt) in standard `sha256sum` format, and the SHA-512 checksums are published in [`CHECKSUMS-SHA512.txt`](CHECKSUMS-SHA512.txt) in standard `sha512sum` format.

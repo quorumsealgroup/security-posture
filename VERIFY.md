@@ -6,8 +6,8 @@ Use this guide to confirm that your copy of `QSG-Watchdog-v1.0.3.zip` is exactly
 
 ```text
 Release file: QSG-Watchdog-v1.0.3.zip
-SHA-256:      d43f26970b3af915b008614a58d16e87982c8c753a006279652addaf3dbffd48
-SHA-512:      c88953419531fed88c6951177a81687b9bcd2953a517146721d61a35bbc2046544e2ec8a98129e9d4671e61f3e703206a9b1d52e77fbcf81a9f4676f4f018e2a
+SHA-256:      0bc831e6ce95309460f8adab06c949e1e96a8feb2d8935bdba98ebc2fc27fa0b
+SHA-512:      62b8c188330f3c5e21ed94d41eaaef61c483425ffe48bedacc6fc45f4ad0582466655d38f410af4969b24f62cab847b0d15733f94e8df76f4349cc8b3fc7c319
 ```
 
 The same value is listed in [`CHECKSUMS.txt`](CHECKSUMS.txt).
@@ -80,7 +80,7 @@ The file is hashed inside your browser and is never uploaded. Once the page has 
 
 ## Read the result
 
-- **Match:** the computed SHA-256 is identical to `d43f26970b3af915b008614a58d16e87982c8c753a006279652addaf3dbffd48`. The browser verifier shows **VERIFIED**. You can continue with installation.
+- **Match:** the computed SHA-256 is identical to `0bc831e6ce95309460f8adab06c949e1e96a8feb2d8935bdba98ebc2fc27fa0b`. The browser verifier shows **VERIFIED**. You can continue with installation.
 - **No match:** the computed SHA-256 differs, even by one character. The browser verifier shows **MISMATCH**, and the `-c` checks report a failure. Do not install the file. Download it again from your official delivery channel. If it still does not match, contact `hello@quorumsealgroup.com`.
 
 Compare the full 64-character digest, not just the beginning or the end.
